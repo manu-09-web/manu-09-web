@@ -1,30 +1,43 @@
-<img src="./banner.svg" width="100%" alt="Manuel Herrera, Ingeniería en TI e Innovación Digital">
+<img src="./banner.svg" width="100%" alt="Manuel Herrera, Ingeniería en TI e Innovación Digital, UP Chiapas">
 
-Estudiante en la Universidad Politécnica de Chiapas. Desarrollo aplicaciones móviles y web, del diseño de la base de datos al despliegue en la nube.
+[LinkedIn](https://www.linkedin.com/in/manuel-de-jes%C3%BAs-herrera-b59a39436/) &nbsp;·&nbsp; [Blog](https://manudev-blog.vercel.app) &nbsp;·&nbsp; [Sitio personal](https://landing-manudev.vercel.app/)
 
-[LinkedIn](https://www.linkedin.com/in/manuel-de-jes%C3%BAs-herrera-b59a39436/) &nbsp;·&nbsp; [Blog](https://manu-09-web.github.io/MiWebQuarto/) &nbsp;·&nbsp; [Sitio personal](https://landing-manudev.vercel.app/)
+Soy **Manuel Herrera**, estudiante de **Ingeniería en Tecnologías de la Información e Innovación Digital** en la UP Chiapas. Me metí a esta carrera porque me apasiona resolver problemas con tecnología y crear soluciones a la medida.
 
-<img src="./linea.svg" width="100%" alt="">
+En equipo casi siempre me encargo del **diseño de la base de datos** y del **despliegue**. En otros proyectos he hecho de todo, desde las pantallas hasta el servidor. También desarrollo ideas propias con ayuda de IA, apoyado en las bases técnicas de mi carrera, para llegar a apps funcionales y escalables.
 
-### Proyectos
+## Tecnologías
 
-**[Gym Tracker](https://github.com/manu-09-web/GymAppkt)**<br>
-Aplicación Android para configurar un entrenamiento, registrar series y consultar un resumen con calorías estimadas.<br>
-<sub>Kotlin · Jetpack Compose · MVVM</sub>
+<img src="./tecnologias.svg" width="100%" alt="Java, Kotlin, Python, C++, JavaScript, HTML, CSS, Jetpack Compose, Figma, FastAPI, MySQL, MariaDB, AWS, Git y GitHub">
 
-**EduControl**<br>
-Sistema web de gestión académica para una escuela primaria, desarrollado en equipo de tres. Participé en el backend, la base de datos y el despliegue en AWS.<br>
-<sub>Java · Javalin · MariaDB · AWS</sub>
+## Proyectos
 
-<img src="./linea.svg" width="100%" alt="">
+<a href="https://github.com/JonnySDE/EduControl"><img src="./educontrol.svg" width="100%" alt="EduControl"></a>
 
-### Tecnologías
+Sistema web para registrar y calcular las evaluaciones de una escuela primaria, hecho en equipo de tres. **Mi parte:** la base de datos, parte del backend y el despliegue en AWS.
 
-![Java](https://img.shields.io/badge/Java-171a4a?style=for-the-badge&logo=openjdk&logoColor=white)
-![Kotlin](https://img.shields.io/badge/Kotlin-171a4a?style=for-the-badge&logo=kotlin&logoColor=white)
-![Jetpack Compose](https://img.shields.io/badge/Jetpack_Compose-171a4a?style=for-the-badge&logo=jetpackcompose&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-171a4a?style=for-the-badge&logo=javascript&logoColor=white)
-![HTML](https://img.shields.io/badge/HTML-171a4a?style=for-the-badge&logo=html5&logoColor=white)
-![CSS](https://img.shields.io/badge/CSS-171a4a?style=for-the-badge)
-![MariaDB](https://img.shields.io/badge/MariaDB-171a4a?style=for-the-badge&logo=mariadb&logoColor=white)
-![AWS](https://img.shields.io/badge/AWS-171a4a?style=for-the-badge)
+`Java` `Javalin` `MariaDB` `JavaScript` `AWS` &nbsp; [Ver repositorio](https://github.com/JonnySDE/EduControl)
+
+<br>
+
+<a href="https://github.com/JonnySDE/MediAlert"><img src="./medialert.svg" width="100%" alt="MediAlert"></a>
+
+App Android que avisa al paciente a la hora de cada medicamento y le permite a su médico dar seguimiento, hecha entre dos. **Mi parte:** las pantallas del paciente, parte del módulo médico, la base de datos y el despliegue de la API en AWS.
+
+`Kotlin` `Jetpack Compose` `FastAPI` `PostgreSQL` `AWS` &nbsp; [Ver app](https://github.com/JonnySDE/MediAlert) · [Ver API](https://github.com/manu-09-web/MediAlert-API)
+
+<br>
+
+<a href="https://manudev-blog.vercel.app"><img src="./manudev.svg" width="100%" alt="manu.dev"></a>
+
+Mi blog y su CMS: un panel para escribir por bloques con vista previa en vivo, más tres APIs para administrar el contenido, generar el sitio y medir visitas.
+
+`React` `TypeScript` `FastAPI` `PostgreSQL` &nbsp; [Visitar blog](https://manudev-blog.vercel.app) · [Ver panel](https://github.com/manu-09-web/manudev-cms-panel) · [Ver API](https://github.com/manu-09-web/manudev-cms-api)
+
+<br>
+
+<a href="https://github.com/manu-09-web/songs-app"><img src="./songsapp.svg" width="100%" alt="Songs App"></a>
+
+App Android para llevar el repertorio de una banda: letras, acordes, tonalidad, tempo y qué tanto domina cada quien sus canciones.
+
+`Kotlin` `Jetpack Compose` `FastAPI` `MySQL` `AWS` &nbsp; [Ver app](https://github.com/manu-09-web/songs-app) · [Ver API](https://github.com/manu-09-web/songs-app-api)
